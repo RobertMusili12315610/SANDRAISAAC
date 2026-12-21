@@ -365,11 +365,6 @@ section {
     transform: translateY(-5px);
 }
 
-.skill-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-}
-
 .skill-card h3 {
     margin-bottom: 1rem;
     color: var(--text-dark);
